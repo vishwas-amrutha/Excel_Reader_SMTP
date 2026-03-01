@@ -1,0 +1,12 @@
+# Sensitive files
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Excel output
+insurers_updated.xlsx
